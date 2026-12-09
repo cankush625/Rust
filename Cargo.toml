@@ -2,4 +2,4 @@
 members = [
     "concepts",
     "guessing_game"
-]
+, "scratch"]
